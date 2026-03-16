@@ -41,6 +41,8 @@
             <pose> 0 0 0 0 0 0 </pose>
             <visualize>true</visualize>
             <update_rate>10</update_rate>
+            <always_on>true</always_on>
+            <topic>camera/image_raw</topic>
             <camera>
                 <horizontal_fov>1.089</horizontal_fov>
                 <image>
@@ -52,10 +54,11 @@
                     <near>0.05</near>
                     <far>8.0</far>
                 </clip>
+                <optical_frame_id>camera_link_optical</optical_frame_id>
             </camera>
-            <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
-                <frame_name>camera_link_optical</frame_name>
-            </plugin>
+            <!-- <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
+                <frame_name>camera_link_optical</frame_name> -->
+            <!-- </plugin> -->
         </sensor>
     </gazebo>
 
